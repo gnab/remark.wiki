@@ -79,9 +79,9 @@ If you want to leave a comment in your markdown, but not render it in the Slide 
 ### HTML
 
 ```markdown
-<!---
+<!--
 I'm a comment.
---->
+-->
 ```
 
 ### Empty Link
