@@ -10,3 +10,4 @@
 * [[FoldingText Support using AppleScript]]
 * [Keynote to Markdown conversion](https://github.com/derickfay/key2txt)
 * The R interface via [the xaringan package](https://github.com/yihui/xaringan) (additional features: create slides via R Markdown, live reload in browser, and MathJax just works)
+* [Remarker](https://github.com/kt3k/remarker) NPM tool to build remark presentations
