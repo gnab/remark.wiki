@@ -24,5 +24,6 @@
 * [[Using with Jekyll]]
 * [[Using with Hugo]]
 * [[Integration with external libraries and tools]]
+* [[HTML/CSS/JS examples]]
 * [[Contributing]]
   * [[Building|Contributing#building]]
