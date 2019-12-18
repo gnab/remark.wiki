@@ -1,5 +1,3 @@
-# HTML, CSS & JS you can use
-
 Based on our users' feedback, here are some code samples you can use to:
 
 * add a GitLab button
