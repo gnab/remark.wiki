@@ -1,9 +1,15 @@
 Based on our users' feedback, here are some code samples you can use to:
 
+Pure HTML/CSS tricks
 * [add header and footer](https://github.com/gnab/remark/issues/501)
-* [show bullet points as sub-slides](https://github.com/gnab/remark/issues/516#issuecomment-430008705)
 * [two-column layout](https://github.com/gnab/remark/issues/538#issuecomment-419173985)
 * [add a GitLab button](https://github.com/gnab/remark/issues/558#issuecomment-500571309)
+
+Integration with remark features
+* [show bullet points as sub-slides](https://github.com/gnab/remark/issues/516#issuecomment-430008705)
 * [add slide-specific CSS](https://github.com/gnab/remark/issues/580#issuecomment-566789225)
 * [override layouts' CSS classes](https://github.com/gnab/remark/issues/503#issuecomment-566948934)
 * [incremental slides + "sticky" part](https://github.com/gnab/remark/issues/407#issuecomment-567953682)
+
+Loading JS
+* [load custom JS (say, adjust text size)](https://github.com/gnab/remark/issues/316#issuecomment-260317092)
