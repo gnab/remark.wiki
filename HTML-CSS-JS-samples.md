@@ -14,4 +14,6 @@ Integration with remark features
 * [incremental slides + "sticky" part](https://github.com/gnab/remark/issues/407#issuecomment-567953682)
 
 Loading JS
-* [load custom JS (say, adjust text size)](https://github.com/gnab/remark/issues/316#issuecomment-260317092)
+* load custom JS jsut like you would in HTML
+  - one example to [adjust text size](https://github.com/gnab/remark/issues/316#issuecomment-260317092)
+  - another example to [adjust text size too](https://github.com/gnab/remark/issues/159#issuecomment-458906378)
