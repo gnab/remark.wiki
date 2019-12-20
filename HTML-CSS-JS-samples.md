@@ -4,6 +4,7 @@ Pure HTML/CSS tricks
 * [add header and footer](https://github.com/gnab/remark/issues/501)
 * [two-column layout](https://github.com/gnab/remark/issues/538#issuecomment-419173985)
 * [add a GitLab button](https://github.com/gnab/remark/issues/558#issuecomment-500571309)
+* [hidden comments](https://github.com/gnab/remark/issues/325#issuecomment-277411597)
 
 Integration with remark features
 * [show bullet points as sub-slides](https://github.com/gnab/remark/issues/516#issuecomment-430008705)
