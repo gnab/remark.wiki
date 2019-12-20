@@ -1,4 +1,7 @@
-You can use Remark with [Hugo](https://gohugo.io) easily by creating a content-type layout that injects the raw Markdown of the page into the element that Remark expects. The key is to use `.RawContent` to avoid changing the Markdown into HTML. A complete working example of this is in [this Hugo theme](https://github.com/xaprb/story).
+You can use Remark with [Hugo](https://gohugo.io) easily by creating a content-type layout that injects the raw Markdown of the page into the element that Remark expects. The key is to use `.RawContent` to avoid changing the Markdown into HTML.
+
+* a complete working example of this is in this Hugo theme by [xaprb](https://github.com/xaprb/story)
+* there is another example from [eueung](https://github.com/eueung/hugo-remark-minion)
 
 For purposes of this wiki page, imagine that you will host your slideshows on your Hugo-generated website, coexisting with your blog and other content.
 
