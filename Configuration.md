@@ -27,6 +27,38 @@ var slideshow = remark.create({
     click: false,
   },
 
+  // Timer options
+  timer: {
+    // Start timer when first change occurs
+    // Default: true
+    // Alternatives: false
+    startOnChange: true,
+
+    // Is it possible to reset the timer
+    // Default: true
+    // Alternatives: false
+    resetable: true,
+
+    // Is the timer enabled
+    // Default: true
+    // Alternatives: false
+    enabled: true,
+
+    // A formatter for the elapsed time in milliseconds, defaults to H:mm:ss
+    formatter: function (elapsedTime) {
+      var left = elapsedTime;
+      var millis = left % 1000; left = Math.floor(left / 1000);
+      var seconds = left % 60; left = Math.floor(left / 60);
+      var minutes = left % 60; left = Math.floor(left / 60);
+      var hours = left;
+
+      return '' + hours + ':' + ([minutes, seconds]
+        .map(function (d) { return '' + d; })
+        .map(function (s) { return s.length < 2 ? '0' + s : s; })
+        .join(':'));
+    }
+  },
+
   // Customize slide number label, either using a format string..
   slideNumberFormat: 'Slide %current% of %total%',
   // .. or by using a format function
