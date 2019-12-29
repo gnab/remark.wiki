@@ -6,6 +6,7 @@ Pure HTML/CSS tricks
 * [two-column layout](https://github.com/gnab/remark/issues/538#issuecomment-419173985)
 * [add a GitLab button](https://github.com/gnab/remark/issues/558#issuecomment-500571309)
 * [hidden comments](https://github.com/gnab/remark/issues/325#issuecomment-277411597)
+* [better code blocks when disabling syntax highlighter](https://github.com/gnab/remark/issues/530#issuecomment-446350027)
 
 Integration with remark features
 * [show bullet points as sub-slides](https://github.com/gnab/remark/issues/516#issuecomment-430008705)
