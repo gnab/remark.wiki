@@ -2,7 +2,7 @@ Based on our users' feedback, here are some code samples you can use to:
 
 Pure HTML/CSS tricks
 * [better blockquotes](https://github.com/gnab/remark/issues/305#issuecomment-403309989)
-* [add header and footer](https://github.com/gnab/remark/issues/501)
+* [add header and footer](https://github.com/gnab/remark/issues/501#issuecomment-392961900)
 * [two-column layout](https://github.com/gnab/remark/issues/538#issuecomment-419173985)
 * [add a GitLab button](https://github.com/gnab/remark/issues/558#issuecomment-500571309)
 * [hidden comments](https://github.com/gnab/remark/issues/325#issuecomment-277411597)
