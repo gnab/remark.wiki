@@ -79,7 +79,12 @@ var slideshow = remark.create({
   // of the textarea with id="source"
   // Default: undefined
   // Alternatives: 'some_file.md', 'https://example.host.com/file.md', ...
-  sourceUrl: undefined
+  sourceUrl: undefined,
+  
+  // Value indicates if presenter notes should be visible or not.
+  // Default: true
+  // Alternatives: false
+  includePresenterNotes: true,
 }); 
 ```
 
