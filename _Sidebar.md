@@ -21,6 +21,7 @@
   * [[API|Configuration#api]]
 * [[Presentation mode]]
 * [[Keyboard shortcuts]]
+* [[Printing / Export to PDF]]
 * [[Static Generators]]
   * [[Using with Jekyll]]
   * [[Using with Hugo]]
