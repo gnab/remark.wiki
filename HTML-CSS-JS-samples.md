@@ -1,4 +1,7 @@
-Based on our users' feedback, here are some code samples you can use to:
+Based on our users' feedback, here are some templates and code samples you can use:
+
+Remark templates
+* https://github.com/1-2-3/remark-it
 
 Pure HTML/CSS tricks
 * [better blockquotes](https://github.com/gnab/remark/issues/305#issuecomment-403309989)
