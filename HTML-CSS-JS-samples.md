@@ -1,7 +1,9 @@
 Based on our users' feedback, here are some templates and code samples you can use:
 
 Remark templates
-* https://github.com/1-2-3/remark-it
+* [1-2-3's theme](https://github.com/1-2-3/remark-it)
+* [Blue standard](https://github.com/sfc-arch/remark-theme)
+* [Story's theme with apron & al](https://story.xaprb.com/slides/adirondack/)
 
 Pure HTML/CSS tricks
 * [better blockquotes](https://github.com/gnab/remark/issues/305#issuecomment-403309989)
