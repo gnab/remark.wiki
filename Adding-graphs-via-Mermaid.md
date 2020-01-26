@@ -29,4 +29,22 @@ Current limitations:
 
 * Multiple graphs/sequence diagrams per slideshow do not interact with each other gracefully (bug report not yet posted to Mermaid) - possibly because of id autonaming and resulting conflicts in rendering.
 
-UPDATE: https://github.com/knsv/mermaid/issues/360
+* Graphs on a slide may require a refresh to show up, if you encountered this problem, try adding following code after you create slides. See [this issue](https://github.com/knsv/mermaid/issues/360) for some details.
+
+    ```javascript
+    mermaid.initialize({
+      startOnLoad: false,
+      cloneCssStyles: false
+    });
+    function initMermaid(s) {
+      var diagrams = document.querySelectorAll('.mermaid');
+      var i;
+      for(i=0;i<diagrams.length;i++){
+        if(diagrams[i].offsetWidth>0){
+          mermaid.init(undefined, diagrams[i]);
+        }
+      }
+    }
+    slideshow.on('afterShowSlide', initMermaid);
+    initMermaid(slideshow.getSlides()[slideshow.getCurrentSlideIndex()]);
+    ```
