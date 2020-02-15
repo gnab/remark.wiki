@@ -17,7 +17,7 @@ The layout's contents will look like the following:
 </head>
 <body>
 <textarea id="source">
-{{ .RawContent }}
+{{- .RawContent -}}
 </textarea>
     <script src="https://gnab.github.io/remark/downloads/remark-latest.min.js"></script>
     <script>
