@@ -10,3 +10,4 @@ See also:
 
 - https://github.com/gnab/remark/issues/50
 - https://github.com/piever/Remark.jl/issues/26
+- https://github.com/astefanutti/decktape
