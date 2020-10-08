@@ -8,5 +8,6 @@ Step 2 is needed to make sure all slides (and not only the first one) are printe
 
 See also:
 
+- https://github.com/melix/deck2pdf
 - https://github.com/gnab/remark/issues/50
 - https://github.com/piever/Remark.jl/issues/26
