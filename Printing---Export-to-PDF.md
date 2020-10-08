@@ -1,3 +1,5 @@
+## Print to PDF
+
 A (very crude) way of printing the slides is:
 
  1. Open in Firefox/Chrome
@@ -6,8 +8,15 @@ A (very crude) way of printing the slides is:
 
 Step 2 is needed to make sure all slides (and not only the first one) are printed.
 
-See also:
+## Using DeckTape
+
+You can install [DeckTape](https://github.com/astefanutti/decktape) and call:
+
+```sh
+decktape remark <url> <filename.pdf> --chrome-arg=--disable-web-security --size 320x240
+```
+
+## See also
 
 - https://github.com/gnab/remark/issues/50
 - https://github.com/piever/Remark.jl/issues/26
-- https://github.com/astefanutti/decktape
