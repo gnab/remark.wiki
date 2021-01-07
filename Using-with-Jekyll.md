@@ -1,6 +1,6 @@
 You can use Remark with [Jekyll](http://jekyllrb.com) quite easily.
 
-Create an html file (has to end in .html for it to be rendered correctly by Jekyll) (the file in this example is default-presentation.html) containing your presentation.
+Create an .md file (the file in this example is default-presentation.md) containing your presentation.
 
     ---
     layout: presentation
@@ -48,7 +48,7 @@ And then make a layout for the presentation in `_layouts` (here named presentati
       </head>
       <body>
         <textarea id="source">
-    {{ content }}
+    {{ page.content }}
         </textarea>
         <script src="https://gnab.github.io/remark/downloads/remark-latest.min.js" type="text/javascript">
         </script>
