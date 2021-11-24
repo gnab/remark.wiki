@@ -163,7 +163,7 @@ slideshow.resume();
 
 Read more about [[naming slides|Markdown#name]].
 
-#### Using Javascript to Create a Continuously Looping Slideshow
+#### Using JavaScript to Create a Continuously Looping Slideshow
 
 After creating your slideshow, a helper function like the one below can be used to automatically navigate through the slides:
 
