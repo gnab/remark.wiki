@@ -15,7 +15,7 @@ Pure HTML/CSS tricks
 
 Integration with remark features
 * [show bullet points as sub-slides](https://github.com/gnab/remark/issues/516#issuecomment-430008705)
-* [add slide-specific CSS](https://github.com/gnab/remark/issues/580#issuecomment-566789225)
+* [add slide-specific CSS](https://github.com/gnab/remark/issues/580#issuecomment-566670084)
 * [override layouts' CSS classes](https://github.com/gnab/remark/issues/503#issuecomment-566948934)
 * [incremental slides + "sticky" part](https://github.com/gnab/remark/issues/407#issuecomment-567953682)
 
