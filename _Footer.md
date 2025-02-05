@@ -28,6 +28,7 @@ end
 ```
 # Heading 1
 ## heading 2
+**name**
 
     </textarea>
     <script src="https://remarkjs.com/downloads/remark-latest.min.js">
