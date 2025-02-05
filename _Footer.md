@@ -26,6 +26,8 @@ def add(a,b)
   a + b
 end
 ```
+# Heading 1
+## heading 2
 
     </textarea>
     <script src="https://remarkjs.com/downloads/remark-latest.min.js">
